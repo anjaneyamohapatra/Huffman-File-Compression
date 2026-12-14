@@ -1,0 +1,13 @@
+# Compiled executable
+huffman
+
+# Temporary output files
+restored.txt
+large_restored.txt
+test.huf
+
+# Object files
+*.o
+
+# macOS system files
+.DS_Store

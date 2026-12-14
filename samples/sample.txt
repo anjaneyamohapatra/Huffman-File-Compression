@@ -1,0 +1,1 @@
+Huffman coding compresses data using variable-length codes.
